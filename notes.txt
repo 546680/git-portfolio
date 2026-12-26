@@ -1,0 +1,1 @@
+Git notes: branches isolate changes.
